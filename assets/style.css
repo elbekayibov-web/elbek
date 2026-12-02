@@ -327,8 +327,7 @@ h2 { font-size: clamp(27px, 3.9vw, 52px); font-weight: 500; line-height: 1.1; le
 /* ---------- Ishlar ---------- */
 .works { display: grid; grid-template-columns: repeat(8, 1fr); gap: 18px; }
 .works .work { grid-column: span 2; }
-/* 4+3: pastki qatordagi 3 ta karta o'rtada */
-.works .work:nth-child(5) { grid-column: 2 / span 2; }
+/* 8 ta karta: 4+4 */
 .work {
   position: relative; overflow: hidden; background: #000;
   border-radius: var(--rc); border: 1px solid var(--line);
